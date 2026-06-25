@@ -265,7 +265,7 @@ class Type type-node
 								<td>Transform</td>
 								<td>
 									<div>
-    If the "Relative to Selection" toggle is enabled, this property returns the selected object's <code class="cs">UnityEngine.Transform</code>.
+    If the "Relative to Selection" toggle is enabled, this property returns the selected object's <code class="cs">Transform</code>.
     </div>
 											<div><small><em>Inherited from <a href="/inspector-gadgets/api/InspectorGadgets.Editor/PropertyVisualiserWindow">Property<wbr>Visualiser<wbr>Window</a></em></small></div>
 								</td>
@@ -274,7 +274,7 @@ class Type type-node
 								<td><a href="/inspector-gadgets/api/InspectorGadgets.Editor/PropertyVisualiserWindow/8D4964B1">Target</a></td>
 								<td><a href="/inspector-gadgets/api/InspectorGadgets.Editor/PropertyReference">Serialization<wbr>.PropertyReference</a></td>
 								<td>
-									<div>A serializable reference to the <code class="cs">UnityEditor.SerializedProperty</code> being visualised.</div>
+									<div>A serializable reference to the <code class="cs">SerializedProperty</code> being visualised.</div>
 											<div><small><em>Inherited from <a href="/inspector-gadgets/api/InspectorGadgets.Editor/PropertyVisualiserWindow">Property<wbr>Visualiser<wbr>Window</a></em></small></div>
 								</td>
 							</tr>
@@ -302,10 +302,10 @@ class Type type-node
 							</tr>
 						</thead>
 							<tbody><tr>
-								<td><a href="/inspector-gadgets/api/InspectorGadgets.Editor/PropertyVisualiserWindow/90E5F4EF">AddVisualiseItem<wbr>&lt;T&gt;<wbr><wbr>(GenericMenu, <wbr>SerializedProperty)<wbr></a></td>
+								<td><a href="/inspector-gadgets/api/InspectorGadgets.Editor/PropertyVisualiserWindow/66C44881">AddVisualiseItem<wbr>&lt;T&gt;<wbr><wbr>(GenericMenu, <wbr>SerializedProperty)<wbr></a></td>
 								<td>void</td>
 								<td>
-									<div>Add a "Visualise" menu item which calls <code class="cs">InspectorGadgets.Editor.PropertyVisualiserWindow.Visualise``1(UnityEditor.SerializedProperty)</code>.</div>
+									<div>Add a "Visualise" menu item which calls <code class="cs">InspectorGadgets.Editor.PropertyVisualiserWindow.Visualise``1(SerializedProperty)</code>.</div>
 											<div><small><em>Inherited from <a href="/inspector-gadgets/api/InspectorGadgets.Editor/PropertyVisualiserWindow">Property<wbr>Visualiser<wbr>Window</a></em></small></div>
 											<div><small><em>static</em></small></div>
 								</td>
@@ -327,7 +327,7 @@ class Type type-node
 								<td>
 									<div>
     Called when this window is unloaded.
-    Unregisters the <code class="cs">InspectorGadgets.Editor.PropertyVisualiserWindow.DoSceneGUI(UnityEditor.SceneView)</code> callback.
+    Unregisters the <code class="cs">InspectorGadgets.Editor.PropertyVisualiserWindow.DoSceneGUI(SceneView)</code> callback.
     </div>
 											<div><small><em>Inherited from <a href="/inspector-gadgets/api/InspectorGadgets.Editor/PropertyVisualiserWindow">Property<wbr>Visualiser<wbr>Window</a></em></small></div>
 								</td>
@@ -338,7 +338,7 @@ class Type type-node
 								<td>
 									<div>
     Called when this window is loaded.
-    Sets the window title and registers the <code class="cs">InspectorGadgets.Editor.PropertyVisualiserWindow.DoSceneGUI(UnityEditor.SceneView)</code> callback.
+    Sets the window title and registers the <code class="cs">InspectorGadgets.Editor.PropertyVisualiserWindow.DoSceneGUI(SceneView)</code> callback.
     </div>
 											<div><small><em>Inherited from <a href="/inspector-gadgets/api/InspectorGadgets.Editor/PropertyVisualiserWindow">Property<wbr>Visualiser<wbr>Window</a></em></small></div>
 								</td>
@@ -354,21 +354,29 @@ class Type type-node
 								</td>
 							</tr>
 							<tr>
-								<td><a href="/inspector-gadgets/api/InspectorGadgets.Editor/FloatVisualiserWindow/045FC9DF">OnSceneGUI<wbr>(SceneView)<wbr></a></td>
+								<td><a href="/inspector-gadgets/api/InspectorGadgets.Editor/FloatVisualiserWindow/9C622943">OnSceneGUI<wbr>(SceneView)<wbr></a></td>
 								<td>void</td>
 								<td>
 									<div>Draws gizmos in the scene to visualise the target property.</div>
 								</td>
 							</tr>
 							<tr>
-								<td><a href="/inspector-gadgets/api/InspectorGadgets.Editor/FloatVisualiserWindow/8D3D55E9">ValidateTarget<wbr>()<wbr></a></td>
-								<td>bool</td>
+								<td><a href="/inspector-gadgets/api/InspectorGadgets.Editor/PropertyVisualiserWindow/B45CFCA0">OnSceneGUI<wbr>(SceneView)<wbr></a></td>
+								<td>void</td>
 								<td>
-									<div>Returns true if the target property is a <code class="cs">UnityEditor.SerializedPropertyType.Float</code>.</div>
+									<div>Override this method to draw gizmos in the scene to visualise the target property.</div>
+											<div><small><em>Inherited from <a href="/inspector-gadgets/api/InspectorGadgets.Editor/PropertyVisualiserWindow">Property<wbr>Visualiser<wbr>Window</a></em></small></div>
 								</td>
 							</tr>
 							<tr>
-								<td><a href="/inspector-gadgets/api/InspectorGadgets.Editor/PropertyVisualiserWindow/08976A7D">Visualise<wbr>&lt;T&gt;<wbr><wbr>(SerializedProperty)<wbr></a></td>
+								<td><a href="/inspector-gadgets/api/InspectorGadgets.Editor/FloatVisualiserWindow/8D3D55E9">ValidateTarget<wbr>()<wbr></a></td>
+								<td>bool</td>
+								<td>
+									<div>Returns true if the target property is a <code class="cs">SerializedPropertyType.Float</code>.</div>
+								</td>
+							</tr>
+							<tr>
+								<td><a href="/inspector-gadgets/api/InspectorGadgets.Editor/PropertyVisualiserWindow/12552D65">Visualise<wbr>&lt;T&gt;<wbr><wbr>(SerializedProperty)<wbr></a></td>
 								<td>void</td>
 								<td>
 									<div>

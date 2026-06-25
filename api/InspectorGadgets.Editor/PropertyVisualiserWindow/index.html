@@ -195,7 +195,7 @@
 	
 		<h1 id="Summary">Summary</h1>
 	<div class="lead">[Editor-Only]
-    Base class for editor windows that help visualise the value of a <code class="cs">UnityEditor.SerializedProperty</code>.
+    Base class for editor windows that help visualise the value of a <code class="cs">SerializedProperty</code>.
     </div>
 
 		<div class="panel panel-default">
@@ -275,7 +275,7 @@ class Type type-node
 								<td>Transform</td>
 								<td>
 									<div>
-    If the "Relative to Selection" toggle is enabled, this property returns the selected object's <code class="cs">UnityEngine.Transform</code>.
+    If the "Relative to Selection" toggle is enabled, this property returns the selected object's <code class="cs">Transform</code>.
     </div>
 								</td>
 							</tr>
@@ -283,7 +283,7 @@ class Type type-node
 								<td><a href="/inspector-gadgets/api/InspectorGadgets.Editor/PropertyVisualiserWindow/8D4964B1">Target</a></td>
 								<td><a href="/inspector-gadgets/api/InspectorGadgets.Editor/PropertyReference">Serialization<wbr>.PropertyReference</a></td>
 								<td>
-									<div>A serializable reference to the <code class="cs">UnityEditor.SerializedProperty</code> being visualised.</div>
+									<div>A serializable reference to the <code class="cs">SerializedProperty</code> being visualised.</div>
 								</td>
 							</tr>
 							<tr>
@@ -310,10 +310,10 @@ class Type type-node
 							</tr>
 						</thead>
 							<tbody><tr>
-								<td><a href="/inspector-gadgets/api/InspectorGadgets.Editor/PropertyVisualiserWindow/90E5F4EF">AddVisualiseItem<wbr>&lt;T&gt;<wbr><wbr>(GenericMenu, <wbr>SerializedProperty)<wbr></a></td>
+								<td><a href="/inspector-gadgets/api/InspectorGadgets.Editor/PropertyVisualiserWindow/66C44881">AddVisualiseItem<wbr>&lt;T&gt;<wbr><wbr>(GenericMenu, <wbr>SerializedProperty)<wbr></a></td>
 								<td>void</td>
 								<td>
-									<div>Add a "Visualise" menu item which calls <code class="cs">InspectorGadgets.Editor.PropertyVisualiserWindow.Visualise``1(UnityEditor.SerializedProperty)</code>.</div>
+									<div>Add a "Visualise" menu item which calls <code class="cs">InspectorGadgets.Editor.PropertyVisualiserWindow.Visualise``1(SerializedProperty)</code>.</div>
 											<div><small><em>static</em></small></div>
 								</td>
 							</tr>
@@ -333,7 +333,7 @@ class Type type-node
 								<td>
 									<div>
     Called when this window is unloaded.
-    Unregisters the <code class="cs">InspectorGadgets.Editor.PropertyVisualiserWindow.DoSceneGUI(UnityEditor.SceneView)</code> callback.
+    Unregisters the <code class="cs">InspectorGadgets.Editor.PropertyVisualiserWindow.DoSceneGUI(SceneView)</code> callback.
     </div>
 								</td>
 							</tr>
@@ -343,7 +343,7 @@ class Type type-node
 								<td>
 									<div>
     Called when this window is loaded.
-    Sets the window title and registers the <code class="cs">InspectorGadgets.Editor.PropertyVisualiserWindow.DoSceneGUI(UnityEditor.SceneView)</code> callback.
+    Sets the window title and registers the <code class="cs">InspectorGadgets.Editor.PropertyVisualiserWindow.DoSceneGUI(SceneView)</code> callback.
     </div>
 								</td>
 							</tr>
@@ -357,7 +357,7 @@ class Type type-node
 								</td>
 							</tr>
 							<tr>
-								<td><a href="/inspector-gadgets/api/InspectorGadgets.Editor/PropertyVisualiserWindow/3B6B6B01">OnSceneGUI<wbr>(SceneView)<wbr></a></td>
+								<td><a href="/inspector-gadgets/api/InspectorGadgets.Editor/PropertyVisualiserWindow/B45CFCA0">OnSceneGUI<wbr>(SceneView)<wbr></a></td>
 								<td>void</td>
 								<td>
 									<div>Override this method to draw gizmos in the scene to visualise the target property.</div>
@@ -371,7 +371,7 @@ class Type type-node
 								</td>
 							</tr>
 							<tr>
-								<td><a href="/inspector-gadgets/api/InspectorGadgets.Editor/PropertyVisualiserWindow/08976A7D">Visualise<wbr>&lt;T&gt;<wbr><wbr>(SerializedProperty)<wbr></a></td>
+								<td><a href="/inspector-gadgets/api/InspectorGadgets.Editor/PropertyVisualiserWindow/12552D65">Visualise<wbr>&lt;T&gt;<wbr><wbr>(SerializedProperty)<wbr></a></td>
 								<td>void</td>
 								<td>
 									<div>

@@ -175,7 +175,7 @@
 <ul>
 <li>Unfortunately, due to the way the nested editor is drawn, arrays and lists of references will draw their editors beneath the list rather than beneath each individual field.</li>
 <li>Some types do not support nesting: <code>GameObject</code>, <code>AudioClip</code>, <code>Material</code>, and <code>RuntimeAnimatorController</code>.</li>
-<li>If you make a custom class, you can add a <code>private const bool NestedObjectDrawers = false;</code> field to is to disable nested object drawers for it in case they don't fit within the layout of your custom editor.</li>
+<li>If you make a custom class, you can add a <code>private const bool NestedObjectDrawers = false;</code> field to that class to disable nested object drawers for it in case they don't fit within the layout of your custom editor.</li>
 </ul>
 <h1 id="drop-component">Drop Component</h1>
 <p>If you drag and drop a <code>GameObject</code> into a <code>Component</code> field, Unity would normally just assign the first <code>Component</code> of the correct type, but if there is more than one then Inspector Gadgets will instead show a context menu for you to choose which one you want:</p>

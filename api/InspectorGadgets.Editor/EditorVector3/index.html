@@ -199,8 +199,8 @@
 	
 		<h1 id="Summary">Summary</h1>
 	<div class="lead">[Editor-Only]
-    An <code class="cs">InspectorGadgets.AutoPrefs.AutoPref`1</code> which encapsulates a <code class="cs">UnityEngine.Vector3</code> value stored in
-    <code class="cs">UnityEditor.EditorPrefs</code>.
+    An <code class="cs">InspectorGadgets.AutoPrefs.AutoPref`1</code> which encapsulates a <code class="cs">Vector3</code> value stored in
+    <code class="cs">EditorPrefs</code>.
     </div>
 
 		<div class="panel panel-default">
@@ -271,7 +271,7 @@ class Type type-node
 							</tr>
 						</thead>
 							<tbody><tr>
-								<td><a href="/inspector-gadgets/api/InspectorGadgets.Editor/EditorVector3/9ABFEB02">EditorVector3<wbr>(string, <wbr>Vector3, <wbr>Action<wbr>&lt;Vector3&gt;<wbr>)<wbr></a></td>
+								<td><a href="/inspector-gadgets/api/InspectorGadgets.Editor/EditorVector3/1AFC32B5">EditorVector3<wbr>(string, <wbr>Vector3, <wbr>Action<wbr>&lt;Vector3&gt;<wbr>)<wbr></a></td>
 									<td>Constructs an <code class="cs">InspectorGadgets.Editor.AutoPrefs.EditorVector3</code> pref.</td>
 							</tr>
 					</tbody></table>
@@ -351,28 +351,36 @@ class Type type-node
 								<td><a href="/inspector-gadgets/api/InspectorGadgets.Editor/EditorVector3/72F29FC1">DeletePref<wbr>()<wbr></a></td>
 								<td>void</td>
 								<td>
-									<div>Deletes the value of this pref from <code class="cs">UnityEditor.EditorPrefs</code> and reverts to the default value.</div>
+									<div>Deletes the value of this pref from <code class="cs">EditorPrefs</code> and reverts to the default value.</div>
 								</td>
 							</tr>
 							<tr>
 								<td><a href="/inspector-gadgets/api/InspectorGadgets.Editor/EditorVector3/B1F4A4CA">IsSaved<wbr>()<wbr></a></td>
 								<td>bool</td>
 								<td>
-									<div>Returns true if <code class="cs">UnityEditor.EditorPrefs</code> currently contains a value for this pref.</div>
+									<div>Returns true if <code class="cs">EditorPrefs</code> currently contains a value for this pref.</div>
 								</td>
 							</tr>
 							<tr>
 								<td><a href="/inspector-gadgets/api/InspectorGadgets.Editor/EditorVector3/3BD4EFF2">Load<wbr>()<wbr></a></td>
 								<td>Vector3</td>
 								<td>
-									<div>Loads the value of this pref from <code class="cs">UnityEditor.EditorPrefs</code>.</div>
+									<div>Loads the value of this pref from <code class="cs">EditorPrefs</code>.</div>
+								</td>
+							</tr>
+							<tr>
+								<td><a href="/inspector-gadgets/api/InspectorGadgets/Vector3/EC0516B1">Load<wbr>()<wbr></a></td>
+								<td>Vector3</td>
+								<td>
+									<div>Loads the value of this pref from <code class="cs">PlayerPrefs</code>.</div>
+											<div><small><em>Inherited from <a href="/inspector-gadgets/api/InspectorGadgets/Vector3">AutoPrefs<wbr>.Vector3</a></em></small></div>
 								</td>
 							</tr>
 							<tr>
 								<td><a href="/inspector-gadgets/api/InspectorGadgets.Editor/EditorVector3/F80A8F82">Save<wbr>()<wbr></a></td>
 								<td>void</td>
 								<td>
-									<div>Saves the value of this pref to <code class="cs">UnityEditor.EditorPrefs</code>.</div>
+									<div>Saves the value of this pref to <code class="cs">EditorPrefs</code>.</div>
 								</td>
 							</tr>
 					</tbody></table>

@@ -212,9 +212,9 @@
 								<dt>Derived Types</dt>
 								<dd>
 									<ul class="list-unstyled">
-											<li><a href="/inspector-gadgets/api/InspectorGadgets.Attributes/MinValueAttribute">MinValueAttribute</a></li>								
 											<li><a href="/inspector-gadgets/api/InspectorGadgets.Attributes/ClampValueAttribute">ClampValueAttribute</a></li>								
 											<li><a href="/inspector-gadgets/api/InspectorGadgets.Attributes/MaxValueAttribute">MaxValueAttribute</a></li>								
+											<li><a href="/inspector-gadgets/api/InspectorGadgets.Attributes/MinValueAttribute">MinValueAttribute</a></li>								
 											<li><a href="/inspector-gadgets/api/InspectorGadgets.Attributes/HasComponentAttribute">Has<wbr>Component<wbr>Attribute</a></li>								
 									</ul>
 								</dd>			
@@ -227,12 +227,12 @@
 	Type--&gt;Base0["PropertyAttribute"]
 	Type["ValidatorAttribute"]
 class Type type-node
-	Derived0["MinValueAttribute"]--&gt;Type
-	click Derived0 "/inspector-gadgets/api/InspectorGadgets.Attributes/MinValueAttribute"
-	Derived1["ClampValueAttribute"]--&gt;Type
-	click Derived1 "/inspector-gadgets/api/InspectorGadgets.Attributes/ClampValueAttribute"
-	Derived2["MaxValueAttribute"]--&gt;Type
-	click Derived2 "/inspector-gadgets/api/InspectorGadgets.Attributes/MaxValueAttribute"
+	Derived0["ClampValueAttribute"]--&gt;Type
+	click Derived0 "/inspector-gadgets/api/InspectorGadgets.Attributes/ClampValueAttribute"
+	Derived1["MaxValueAttribute"]--&gt;Type
+	click Derived1 "/inspector-gadgets/api/InspectorGadgets.Attributes/MaxValueAttribute"
+	Derived2["MinValueAttribute"]--&gt;Type
+	click Derived2 "/inspector-gadgets/api/InspectorGadgets.Attributes/MinValueAttribute"
 	Derived3["HasComponentAttribute"]--&gt;Type
 	click Derived3 "/inspector-gadgets/api/InspectorGadgets.Attributes/HasComponentAttribute"
 
@@ -288,7 +288,7 @@ public abstract class ValidatorAttribute : PropertyAttribute</code></pre>
 								<td><a href="/inspector-gadgets/api/InspectorGadgets.Attributes/ValidatorAttribute/FCF75FDA">TryValidate<wbr>(double)<wbr></a></td>
 								<td>bool</td>
 								<td>
-									<div>Validates a <code class="cs"><a href="/inspector-gadgets">double</a></code> value or returns false to revert to the previous value.</div>
+									<div>Validates a <code class="cs">System.Double</code> value or returns false to revert to the previous value.</div>
 								</td>
 							</tr>
 							<tr>
@@ -299,10 +299,10 @@ public abstract class ValidatorAttribute : PropertyAttribute</code></pre>
 								</td>
 							</tr>
 							<tr>
-								<td><a href="/inspector-gadgets/api/InspectorGadgets.Attributes/ValidatorAttribute/8A1425B4">TryValidate<wbr>(Object)<wbr></a></td>
+								<td><a href="/inspector-gadgets/api/InspectorGadgets.Attributes/ValidatorAttribute/D0D7F5E7">TryValidate<wbr>(Object)<wbr></a></td>
 								<td>bool</td>
 								<td>
-									<div>Validates an <code class="cs">UnityEngine.Object</code> value or returns false to revert to the previous value.</div>
+									<div>Validates an <code class="cs">Object</code> value or returns false to revert to the previous value.</div>
 								</td>
 							</tr>
 					</tbody></table>

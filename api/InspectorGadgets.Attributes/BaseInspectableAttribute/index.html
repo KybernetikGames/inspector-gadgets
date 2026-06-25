@@ -219,8 +219,8 @@
 								<dt>Derived Types</dt>
 								<dd>
 									<ul class="list-unstyled">
-											<li><a href="/inspector-gadgets/api/InspectorGadgets.Attributes/ButtonAttribute">ButtonAttribute</a></li>								
 											<li><a href="/inspector-gadgets/api/InspectorGadgets.Attributes/LabelAttribute">LabelAttribute</a></li>								
+											<li><a href="/inspector-gadgets/api/InspectorGadgets.Attributes/ButtonAttribute">ButtonAttribute</a></li>								
 											<li><a href="/inspector-gadgets/api/InspectorGadgets.Attributes/InspectableAttribute">InspectableAttribute</a></li>								
 									</ul>
 								</dd>			
@@ -234,10 +234,10 @@
 	Type-.-&gt;Interface0["IComparable&lt;BaseInspectableAttribute&gt;"]
 	Type["BaseInspectableAttribute"]
 class Type type-node
-	Derived0["ButtonAttribute"]--&gt;Type
-	click Derived0 "/inspector-gadgets/api/InspectorGadgets.Attributes/ButtonAttribute"
-	Derived1["LabelAttribute"]--&gt;Type
-	click Derived1 "/inspector-gadgets/api/InspectorGadgets.Attributes/LabelAttribute"
+	Derived0["LabelAttribute"]--&gt;Type
+	click Derived0 "/inspector-gadgets/api/InspectorGadgets.Attributes/LabelAttribute"
+	Derived1["ButtonAttribute"]--&gt;Type
+	click Derived1 "/inspector-gadgets/api/InspectorGadgets.Attributes/ButtonAttribute"
 	Derived2["InspectableAttribute"]--&gt;Type
 	click Derived2 "/inspector-gadgets/api/InspectorGadgets.Attributes/InspectableAttribute"
 
@@ -310,7 +310,7 @@ public abstract class BaseInspectableAttribute : Attribute, IComparable&lt;BaseI
 								<td>GUIContent</td>
 								<td>
 									<div>
-    The <code class="cs">UnityEngine.GUIContent</code> used for this inspectable's label, creates from the <code class="cs">InspectorGadgets.Attributes.BaseInspectableAttribute.Label</code> and
+    The <code class="cs">GUIContent</code> used for this inspectable's label, creates from the <code class="cs">InspectorGadgets.Attributes.BaseInspectableAttribute.Label</code> and
     <code class="cs">InspectorGadgets.Attributes.BaseInspectableAttribute.Tooltip</code>.
     </div>
 								</td>

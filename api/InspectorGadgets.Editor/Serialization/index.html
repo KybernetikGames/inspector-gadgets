@@ -257,7 +257,7 @@ class Type type-node
 								<td><a href="/inspector-gadgets/api/InspectorGadgets.Editor/Serialization/8189FD25">ArrayDataPrefix</a></td>
 								<td>.Array.data[</td>
 								<td>
-									<div>The text used in a <code class="cs">UnityEditor.SerializedProperty.propertyPath</code> to denote array elements.</div>
+									<div>The text used in a <code class="cs">SerializedProperty.propertyPath</code> to denote array elements.</div>
 											<div><small><em>static</em></small></div>
 								</td>
 							</tr>
@@ -265,7 +265,7 @@ class Type type-node
 								<td><a href="/inspector-gadgets/api/InspectorGadgets.Editor/Serialization/D188FC03">ArrayDataSuffix</a></td>
 								<td>]</td>
 								<td>
-									<div>The text used in a <code class="cs">UnityEditor.SerializedProperty.propertyPath</code> to denote array elements.</div>
+									<div>The text used in a <code class="cs">SerializedProperty.propertyPath</code> to denote array elements.</div>
 											<div><small><em>static</em></small></div>
 								</td>
 							</tr>
@@ -295,18 +295,39 @@ class Type type-node
 							</tr>
 						</thead>
 							<tbody><tr>
-								<td><a href="/inspector-gadgets/api/InspectorGadgets.Editor/Serialization/502EA843">GetFriendlyPath<wbr>(SerializedProperty)<wbr></a></td>
-								<td>string</td>
+								<td><a href="/inspector-gadgets/api/InspectorGadgets.Editor/Serialization/FEE75B74">EntityIdToObject<wbr>(int)<wbr></a></td>
+								<td>Object</td>
 								<td>
-									<div>Returns a user friendly version of the <code class="cs">UnityEditor.SerializedProperty.propertyPath</code>.</div>
+									<div>[Editor-Only] Returns the object with the specified `entityId`.</div>
 											<div><small><em>static</em></small></div>
 								</td>
 							</tr>
 							<tr>
-								<td><a href="/inspector-gadgets/api/InspectorGadgets.Editor/Serialization/AECEFE20">GetValue<wbr>(<wbr>Serialized<wbr>Property, <wbr>Object)<wbr></a></td>
+								<td><a href="/inspector-gadgets/api/InspectorGadgets.Editor/Serialization/8BD18EFF">GetEntityId<wbr>(Object)<wbr></a></td>
+								<td>int</td>
+								<td>
+									<div>[Editor-Only]
+    <ul>
+    <li>In Unity 6.3+: returns the entity ID of the object.</li>
+    <li>In older versions: returns the instance ID of the object.</li>
+    </ul>
+    </div>
+											<div><small><em>static</em></small></div>
+								</td>
+							</tr>
+							<tr>
+								<td><a href="/inspector-gadgets/api/InspectorGadgets.Editor/Serialization/AE85DB53">GetFriendlyPath<wbr>(SerializedProperty)<wbr></a></td>
+								<td>string</td>
+								<td>
+									<div>Returns a user friendly version of the <code class="cs">SerializedProperty.propertyPath</code>.</div>
+											<div><small><em>static</em></small></div>
+								</td>
+							</tr>
+							<tr>
+								<td><a href="/inspector-gadgets/api/InspectorGadgets.Editor/Serialization/CD03F5F8">GetValue<wbr>(<wbr>Serialized<wbr>Property, <wbr>Object)<wbr></a></td>
 								<td>Object</td>
 								<td>
-									<div>Gets the value of the specified <code class="cs">UnityEditor.SerializedProperty</code>.</div>
+									<div>Gets the value of the specified <code class="cs">SerializedProperty</code>.</div>
 											<div><small><em>static</em></small></div>
 								</td>
 							</tr>

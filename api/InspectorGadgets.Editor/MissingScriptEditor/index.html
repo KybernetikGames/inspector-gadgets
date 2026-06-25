@@ -196,7 +196,7 @@
 	
 		<h1 id="Summary">Summary</h1>
 	<div class="lead">[Editor-Only]
-    A custom Inspector for <code class="cs">UnityEngine.MonoBehaviour</code> but not its children, so it should only ever get used on
+    A custom Inspector for <code class="cs">MonoBehaviour</code> but not its children, so it should only ever get used on
     missing scripts.
     </div>
 
@@ -215,7 +215,7 @@
 								<dt>Base Types</dt>
 								<dd>
 									<ul class="list-unstyled">										
-											<li>Editor</li>								
+											<li>UnityEditor<wbr>.Editor</li>								
 									</ul>
 								</dd>				
 							
@@ -231,7 +231,7 @@
 					<div class="col-md-6">
 						<div class="mermaid">
 							graph BT
-	Type--&gt;Base0["Editor"]
+	Type--&gt;Base0["UnityEditor.Editor"]
 	Type["MissingScriptEditor"]
 class Type type-node
 	Derived0["Editor&lt;T&gt;"]--&gt;Type
@@ -245,7 +245,7 @@ class Type type-node
 
 	<h1 id="Syntax">Syntax</h1>
 	<pre><code>[CustomEditor(typeof(MonoBehaviour), isFallback = true)]
-public class MissingScriptEditor : Editor</code></pre>
+public class MissingScriptEditor : UnityEditor.Editor</code></pre>
 
 
 

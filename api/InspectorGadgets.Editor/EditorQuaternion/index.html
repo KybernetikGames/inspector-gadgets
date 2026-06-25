@@ -199,8 +199,8 @@
 	
 		<h1 id="Summary">Summary</h1>
 	<div class="lead">[Editor-Only]
-    An <code class="cs">InspectorGadgets.AutoPrefs.AutoPref`1</code> which encapsulates a <code class="cs">UnityEngine.Quaternion</code> value stored in
-    <code class="cs">UnityEditor.EditorPrefs</code>.
+    An <code class="cs">InspectorGadgets.AutoPrefs.AutoPref`1</code> which encapsulates a <code class="cs">Quaternion</code> value stored in
+    <code class="cs">EditorPrefs</code>.
     </div>
 
 		<div class="panel panel-default">
@@ -272,11 +272,11 @@ class Type type-node
 						</thead>
 							<tbody><tr>
 								<td><a href="/inspector-gadgets/api/InspectorGadgets.Editor/EditorQuaternion/20D751B7">EditorQuaternion<wbr>(string)<wbr></a></td>
-									<td>Constructs a <code class="cs">UnityEngine.Quaternion</code> pref with the specified `key` and <code class="cs">UnityEngine.Quaternion.identity</code> as the default value.</td>
+									<td>Constructs a <code class="cs">Quaternion</code> pref with the specified `key` and <code class="cs">Quaternion.identity</code> as the default value.</td>
 							</tr>
 							<tr>
-								<td><a href="/inspector-gadgets/api/InspectorGadgets.Editor/EditorQuaternion/3F6FBA05">EditorQuaternion<wbr>(string, <wbr>Quaternion, <wbr>Action<wbr>&lt;Quaternion&gt;<wbr>)<wbr></a></td>
-									<td>Constructs a <code class="cs">UnityEngine.Quaternion</code> pref with the specified `key` and `defaultValue`.</td>
+								<td><a href="/inspector-gadgets/api/InspectorGadgets.Editor/EditorQuaternion/28D4EFEE">EditorQuaternion<wbr>(string, <wbr>Quaternion, <wbr>Action<wbr>&lt;Quaternion&gt;<wbr>)<wbr></a></td>
+									<td>Constructs a <code class="cs">Quaternion</code> pref with the specified `key` and `defaultValue`.</td>
 							</tr>
 					</tbody></table>
 				</div>
@@ -363,28 +363,36 @@ class Type type-node
 								<td><a href="/inspector-gadgets/api/InspectorGadgets.Editor/EditorQuaternion/78AB52CA">DeletePref<wbr>()<wbr></a></td>
 								<td>void</td>
 								<td>
-									<div>Deletes the value of this pref from <code class="cs">UnityEditor.EditorPrefs</code> and reverts to the default value.</div>
+									<div>Deletes the value of this pref from <code class="cs">EditorPrefs</code> and reverts to the default value.</div>
 								</td>
 							</tr>
 							<tr>
 								<td><a href="/inspector-gadgets/api/InspectorGadgets.Editor/EditorQuaternion/351269FB">IsSaved<wbr>()<wbr></a></td>
 								<td>bool</td>
 								<td>
-									<div>Returns true if <code class="cs">UnityEditor.EditorPrefs</code> currently contains a value for this pref.</div>
+									<div>Returns true if <code class="cs">EditorPrefs</code> currently contains a value for this pref.</div>
 								</td>
 							</tr>
 							<tr>
 								<td><a href="/inspector-gadgets/api/InspectorGadgets.Editor/EditorQuaternion/58540522">Load<wbr>()<wbr></a></td>
 								<td>Quaternion</td>
 								<td>
-									<div>Loads the value of this pref from <code class="cs">UnityEditor.EditorPrefs</code>.</div>
+									<div>Loads the value of this pref from <code class="cs">EditorPrefs</code>.</div>
+								</td>
+							</tr>
+							<tr>
+								<td><a href="/inspector-gadgets/api/InspectorGadgets/Quaternion/48C981F6">Load<wbr>()<wbr></a></td>
+								<td>Quaternion</td>
+								<td>
+									<div>Loads the value of this pref from <code class="cs">PlayerPrefs</code>.</div>
+											<div><small><em>Inherited from <a href="/inspector-gadgets/api/InspectorGadgets/Quaternion">AutoPrefs<wbr>.Quaternion</a></em></small></div>
 								</td>
 							</tr>
 							<tr>
 								<td><a href="/inspector-gadgets/api/InspectorGadgets.Editor/EditorQuaternion/9B8A6552">Save<wbr>()<wbr></a></td>
 								<td>void</td>
 								<td>
-									<div>Saves the value of this pref to <code class="cs">UnityEditor.EditorPrefs</code>.</div>
+									<div>Saves the value of this pref to <code class="cs">EditorPrefs</code>.</div>
 								</td>
 							</tr>
 					</tbody></table>

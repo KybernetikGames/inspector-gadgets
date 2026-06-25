@@ -194,7 +194,7 @@
 	
 	
 		<h1 id="Summary">Summary</h1>
-	<div class="lead">[Editor-Only] A custom Inspector for <code class="cs">UnityEngine.Transform</code> components.</div>
+	<div class="lead">[Editor-Only] A custom Inspector for <code class="cs">Transform</code> components.</div>
 
 		<div class="panel panel-default">
   			<div class="panel-body">
@@ -211,7 +211,7 @@
 								<dt>Base Types</dt>
 								<dd>
 									<ul class="list-unstyled">										
-											<li>Editor</li>								
+											<li>UnityEditor<wbr>.Editor</li>								
 									</ul>
 								</dd>				
 							
@@ -221,7 +221,7 @@
 					<div class="col-md-6">
 						<div class="mermaid">
 							graph BT
-	Type--&gt;Base0["Editor"]
+	Type--&gt;Base0["UnityEditor.Editor"]
 	Type["TransformEditor"]
 class Type type-node
 
@@ -234,7 +234,7 @@ class Type type-node
 	<h1 id="Syntax">Syntax</h1>
 	<pre><code>[CustomEditor(typeof(Transform))]
 [CanEditMultipleObjects]
-public class TransformEditor : Editor</code></pre>
+public class TransformEditor : UnityEditor.Editor</code></pre>
 
 
 

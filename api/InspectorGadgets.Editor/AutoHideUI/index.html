@@ -245,8 +245,8 @@ public sealed class AutoHideUI : ScriptableObject</code></pre>
 
 	<h1 id="Remarks">Remarks</h1>
 	<div>
-     The only reason this class inherits from <code class="cs">UnityEngine.ScriptableObject</code> is so that
-     <code class="cs">UnityEditor.MonoScript.FromScriptableObject(UnityEngine.ScriptableObject)</code> can be used to find its file path to determine whether it is in
+     The only reason this class inherits from <code class="cs">ScriptableObject</code> is so that
+     <code class="cs">MonoScript.FromScriptableObject</code> can be used to find its file path to determine whether it is in
      the process of being deleted.
      </div>
 
@@ -261,7 +261,7 @@ public sealed class AutoHideUI : ScriptableObject</code></pre>
 					</tr>
 				</thead>
 					<tbody><tr>
-						<td>Initialize<wbr>On<wbr>Load<wbr>Attribute</td>
+						<td>InitializeOnLoad</td>
 						<td></td>
 					</tr>
 			</tbody></table>
@@ -290,7 +290,7 @@ public sealed class AutoHideUI : ScriptableObject</code></pre>
 								<td>
 									<div>
     If true, selecting a UI object will focus the scene camera on that object. Otherwise it will focus on the
-    root <code class="cs">UnityEngine.Canvas</code> of that object.
+    root <code class="cs">Canvas</code> of that object.
     </div>
 											<div><small><em>static</em></small></div>
 								</td>
@@ -363,7 +363,7 @@ public sealed class AutoHideUI : ScriptableObject</code></pre>
 								<td><a href="/inspector-gadgets/api/InspectorGadgets.Editor/AutoHideUI/E79930C5">RequireCanvas</a></td>
 								<td></td>
 								<td>
-									<div>Should this system only activate for objects with a <code class="cs">UnityEngine.Canvas</code> on a parent?</div>
+									<div>Should this system only activate for objects with a <code class="cs">Canvas</code> on a parent?</div>
 											<div><small><em>static</em></small></div>
 								</td>
 							</tr>
